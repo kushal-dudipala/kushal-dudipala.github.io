@@ -1,13 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
-<meta name="keywords" content="Kushal Dudipala, Georgia Tech, neuroscience, machine learning, research, portfolio">
-<meta name="author" content="Kushal Dudipala">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kushal Dudipala - Portfolio</title>
-    
+
+    <!-- SEO basics -->
+    <title>Kushal Dudipala – Neuroscience &amp; Machine Learning | Georgia Tech</title>
+    <meta name="description" content="Kushal Dudipala is Lab Manager at the Murty Lab, Georgia Tech, working at the intersection of neuroscience and machine learning to improve artificial intelligence from biological intelligence.">
+    <meta name="author" content="Kushal Dudipala">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://kushal-dudipala.github.io/">
+
+    <!-- Link previews (LinkedIn, Slack, iMessage, X, etc.) -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Kushal Dudipala">
+    <meta property="og:description" content="Lab Manager at the Murty Lab, Georgia Tech. Neuroscience × machine learning.">
+    <meta property="og:url" content="https://kushal-dudipala.github.io/">
+    <meta property="og:image" content="https://kushal-dudipala.github.io/picture_of_me.jpg">
+    <meta property="og:site_name" content="Kushal Dudipala">
+    <meta property="profile:first_name" content="Kushal">
+    <meta property="profile:last_name" content="Dudipala">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kushal Dudipala">
+    <meta name="twitter:description" content="Lab Manager at the Murty Lab, Georgia Tech. Neuroscience × machine learning.">
+    <meta name="twitter:image" content="https://kushal-dudipala.github.io/picture_of_me.jpg">
+
+    <!-- Tells Google this site, your GitHub and your Scholar page are the same person -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Kushal Dudipala",
+        "url": "https://kushal-dudipala.github.io/",
+        "image": "https://kushal-dudipala.github.io/picture_of_me.jpg",
+        "email": "mailto:kushaldudipala@gmail.com",
+        "jobTitle": "Lab Manager",
+        "worksFor": {
+            "@type": "Organization",
+            "name": "Murty Lab, Georgia Institute of Technology"
+        },
+        "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Georgia Institute of Technology"
+        },
+        "knowsAbout": ["Neuroscience", "Machine Learning", "Computational Neuroscience", "PyTorch"],
+        "sameAs": [
+            "https://github.com/kushal-dudipala",
+            "https://scholar.google.com/citations?user=p6EzXPkAAAAJ"
+        ]
+    }
+    </script>
+
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -62,6 +105,13 @@
             font-style: italic;
         }
 
+        .about {
+            font-size: 1rem;
+            color: #4b5563;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
         .highlights {
             font-size: 1rem;
             color: #4b5563;
@@ -101,6 +151,13 @@
         .profile-image:hover {
             border-color: #9ca3af;
             background: linear-gradient(135deg, #e5e7eb, #d1d5db);
+        }
+
+        .profile-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 12px;
         }
 
         .links {
@@ -144,6 +201,9 @@
             text-align: center;
         }
 
+        .email a { color: inherit; text-decoration: none; }
+        .email a:hover { text-decoration: underline; }
+
         @media (max-width: 768px) {
             body { padding: 2rem 1.5rem 1rem 1.5rem; letter-spacing: -0.01em; }
             .name { font-size: 2rem; }
@@ -155,52 +215,46 @@
     </style>
 </head>
 <body>
-    <div class="container">
-        <section class="intro-section">
+    <main class="container">
+        <header class="intro-section">
             <div class="intro-content">
                 <h1 class="name">Kushal Dudipala</h1>
                 <p class="title">Lab Manager @ Murty Lab, Georgia Tech</p>
 
                 <p class="description">
-                    I work at the intersection of neuroscience and machine learning 
+                    I work at the intersection of neuroscience and machine learning
                     to build systems that improve artificial intelligence from biological intelligence.
                 </p>
 
                 <p class="bio">
-                    B.S in Computer Science (theory and intelligence) & B.S in Biology @ Georgia Tech
+                    B.S. in Computer Science (Theory and Intelligence) &amp; B.S. in Biology @ Georgia Tech
                 </p>
 
-                <div class="links">
-                    <a href="https://github.com/kushal-dudipala" class="link" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href="https://scholar.google.com/citations?user=p6EzXPkAAAAJ&hl=en" class="link" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+                <nav class="links" aria-label="Profiles">
+                    <a href="https://github.com/kushal-dudipala" class="link" target="_blank" rel="me noopener">GitHub</a>
+                    <a href="https://scholar.google.com/citations?user=p6EzXPkAAAAJ&amp;hl=en" class="link" target="_blank" rel="me noopener">Google Scholar</a>
                     <a href="kushal_cv.pdf" class="link" download>Download CV</a>
-                </div>
-
+                </nav>
             </div>
 
             <div class="profile-image">
-                <img src="picture_of_me.jpg" alt="Kushal Dudipala" style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;">
+                <img src="picture_of_me.jpg" alt="Photo of Kushal Dudipala" width="200" height="340">
             </div>
+        </header>
+
+        <section class="about" aria-label="About">
+            <p>
+                My work focuses on understanding how neural computation gives rise to perception requires models that
+                capture the causal link between representations in the brain and the behaviors they generate. I've built
+                and trained models in PyTorch, working with large-scale datasets and developing methods to learn meaningful
+                structure from complex systems. Outside of research, I love cooking, playing video games, and traveling when
+                I can.
+            </p>
         </section>
 
-        <div style="
-            font-size: 1rem;
-            color: #4b5563;
-            margin-bottom: 2rem;
-            line-height: 1.7;
-        ">
-
-            My work focuses on understanding how neural computation gives rise to perception requires models that 
-            capture the causal link between representations in the brain and the behaviors they generate. I've built 
-            and trained models in PyTorch, working with large-scale datasets and developing methods to learn meaningful 
-            structure from complex systems. Outside of research, I love cooking, playing video games, and traveling when
-            I can.
-        </div>
-
-
-        <div class="email">
-            contact me: kushaldudipala@gmail.com
-        </div>
-    </div>
+        <footer class="email">
+            contact me: <a href="mailto:kushaldudipala@gmail.com">kushaldudipala@gmail.com</a>
+        </footer>
+    </main>
 </body>
 </html>
